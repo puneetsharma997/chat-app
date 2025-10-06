@@ -1,0 +1,769 @@
+// LOGIN AND SIGN UP PAGE CSS ------------------------------------------
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  // background-color: #658efe;
+  background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+  height: 100vh;
+
+  .form-wrapper {
+    border-radius: 10px;
+    background-color: white;
+    padding: 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    .disabled {
+      pointer-events: none;
+      opacity: 0.5;
+    }
+
+    .chat-heading-name-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      .app-name {
+        // color: #5d5b8d;
+        background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: bold;
+        font-size: 2rem;
+        font-family: 'Poppins';
+      }
+      p {
+        font-family: 'Poppins';
+        font-weight: 600;
+        // color: #5d5b8d;
+        background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 1rem;
+      }
+
+    }
+
+
+    .heading {
+      // color: #5d5b8d;
+      background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 1.26rem;
+      font-family: 'Poppins';
+      font-weight: 600;
+    }
+
+    .display-name {
+      width: 20rem;
+    }
+    .email {
+      width: 20rem;
+    }
+    .password {
+      width: 20rem;
+      margin-bottom: 15px !important;
+    }
+
+    .image-upload-container {
+      display: flex;
+      gap: 5rem;
+      height: 3rem;
+      width: 100%;
+
+      .ant-image {
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        img {
+          border-radius: 50%;
+          width: 3.5rem;
+          height: 3.5rem;
+        }
+      }
+      .upload-image {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0px !important;
+        margin-top: 0.2rem !important;
+        width: 90% !important;
+        .ant-row {
+          width: 90% !important;
+        }
+        .ant-upload {
+          width: 90%;
+        }
+      }
+      .logo-upload-btn {
+        height: 2rem;
+        border-radius: 8px;
+        border: none;
+        width: 90%;
+        color: #F79327;
+        // background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        // -webkit-background-clip: text;
+        // -webkit-text-fill-color: transparent;
+      }
+    }
+
+    .sign-up-btn{
+      width: 36%;
+      height: 2.3rem;
+      border-radius: 6px;
+      // background-color: #658efe;
+      background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .footer {
+      color: #5d5b8d !important;
+      font-size: 0.9rem;
+      margin-top: 0.4rem;
+      font-family: 'Roboto';
+      .register-login-link {
+        background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 500;
+      }
+    }
+
+  }
+}
+
+// HOMEPAGE CSS ---------------------------------------------------
+.homepage-container {
+  // background-color: #658efe;
+  background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .homepage-wrapper {
+    border: 1px solid white;
+    border-radius: 9px;
+    width: 65%;
+    height: 80%;
+    display: flex;
+    overflow: hidden;
+
+
+    // LEFT SIDEBAR CSS ---------------------------------------------------
+    .sidebar-container {
+      flex: 1;
+      background-color: #f6f6f6;
+
+      // NAVAR CSS ---------------------------------------------------
+      .navbar-container {
+        display: flex;
+        align-items: center;
+        background-color: #ebebf4;
+        height: 3rem;
+        padding: 0.6rem;
+        justify-content: space-between;
+        // color: #4d7cfa;
+        background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 0.6rem;
+        margin-top: 0.6rem;
+
+        .nav-chat-name {
+          // font-family: 'Poppins';
+          font-size: 0.9rem;
+          font-weight: 500;
+        }
+
+        .nav-user {
+          display: flex;
+          align-items: center;
+          gap: 0.6rem;
+          margin-left: 0.6rem;
+
+          span {
+            font-family: 'Poppins';
+            font-size: 1.1rem;
+            font-weight: 600;
+          }
+          img {
+            background-color: #ddddf7;
+            height: 3rem;
+            width: 3rem;
+            border-radius: 50%;
+            object-fit: cover;
+          }
+        }
+
+        .top-bar-icons {
+          display: flex;
+          align-items: center;
+          gap: 0.42rem;
+          img {
+            width: 2rem;
+            height: 2rem;
+            cursor: pointer;
+          }
+        }
+      }
+
+      // SEARCH BAR CSS ---------------------------------------------------
+      .search-container {
+        background-color: #f6f6f6;
+
+        .searchForm {
+          padding: 0.6rem;
+          width: 80%;
+          margin-left: 1.2rem;
+          margin-right: 1.2rem;
+          background-color: white;
+          border-radius: 50px;
+          display: flex;
+          align-items: center;
+
+          input {
+            border: none;
+            outline: none;
+            background-color: transparent;
+            color: #9c9899;
+            font-family: 'Poppins';
+            font-size: 0.9rem;
+            font-weight: 500;
+            width: 90%;
+
+            &::placeholder {
+              color: rgb(204, 200, 200);
+            }
+          }
+          img {
+            width: 1.2rem;
+            height: 1.2rem;
+            padding-left: 0.6rem;
+            cursor: pointer;
+          }
+        }
+
+        .users-chat {
+          display: flex;
+          align-items: center;
+          padding-top: 0.6rem;
+          padding-bottom: 0.6rem;
+          padding-right: 0.6rem;
+          padding-left: 1.2rem;
+          gap: 1rem;
+          // color: #4d7cfa;
+          background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          cursor: pointer;
+          // margin-left: 0.6rem;
+          margin-top: 0.6rem;
+          border-bottom: 1px solid rgb(223, 217, 217);
+
+          &:hover {
+            filter: brightness(70%);
+            background-blend-mode: color-burn;
+          }
+
+          img {
+            height: 3rem;
+            width: 3rem;
+            border-radius: 50%;
+            object-fit: cover;
+          }
+
+          .users-chat-info {
+            span {
+              font-family: 'Poppins';
+              font-weight: 600;
+            }
+          }
+        }
+      }
+
+      // CONTACT LIST CSS ---------------------------------------------------
+      .contact-list-container {
+        margin-left: 0.6rem;
+        max-height: 55vh;
+        overflow: scroll;
+        padding-top: 0.6rem;
+
+        /* Scrollbar Style */
+        &::-webkit-scrollbar {
+          width: 3px;
+        }
+        &::-webkit-scrollbar-thumb {
+            border-radius: 5px;
+            // background-color: #7295ef;
+            background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+        }
+        &::-webkit-scrollbar-thumb:hover {
+            background-color: black;
+        }
+
+        .users-chat {
+          display: flex;
+          align-items: center;
+          padding: 0.6rem;
+          gap: 1rem;
+          // color: #4d7cfa;
+          background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          cursor: pointer;
+          &:hover {
+            filter: brightness(70%);
+            background-blend-mode: color-burn;
+          }
+
+          img {
+            height: 3rem;
+            width: 3rem;
+            border-radius: 50%;
+            object-fit: cover;
+          }
+
+          .users-chat-info {
+            span {
+              font-family: 'Poppins';
+              font-weight: 600;
+            }
+            p {
+              color: #9a9a9d;
+              font-family: 'Poppins';
+              font-size: 0.86rem;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+
+
+    // RIGHT CHAT CSS ---------------------------------------------------
+    .chat-container {
+      flex: 2;
+      background-color: white;
+
+      .chat-top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: white;
+        height: 3rem;
+        padding: 0.6rem;
+        border-bottom: 1px solid rgb(223, 217, 217);
+        padding-left: 1.2rem;
+        margin-top: 0.3rem;
+
+        .chat-top-bar-name-image {
+          display: flex;
+          align-items: center;
+          gap: 0.6rem;
+
+          img {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+          }
+
+          span {
+            font-family: 'Poppins';
+            font-size: 1rem;
+            font-weight: 600;
+            background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+        }
+
+        button {
+          height: 1.8rem;
+          width: 5rem;
+          margin-right: 1rem;
+          border-radius: 6px;
+          // background-color: #4d7cfa;
+          background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+          color: white;
+          font-family: 'Poppins';
+          font-weight: 500;
+          font-size: 13px;
+          border: none;
+          cursor: pointer;
+        }
+      }
+
+      .all-messages-container {
+        padding-left: 1.2rem;
+        padding-right: 1.2rem;
+        height: calc(100% - 150px);
+        border-bottom: 1px solid rgb(223, 217, 217);
+        overflow: scroll;
+        &::-webkit-scrollbar {
+          width: 3.6px;
+        }
+        &::-webkit-scrollbar-thumb {
+            border-radius: 5px;
+            background-color: rgb(164, 164, 164);
+        }
+        &::-webkit-scrollbar-thumb:hover {
+            background-color: black;
+        }
+
+        .single-message-container {
+          display: flex;
+          gap: 1.2rem;
+          padding-top: 0.9rem;
+          padding-bottom: 0.9rem;
+
+          .single-message-info {
+            img {
+              width: 2rem;
+              height: 2rem;
+              border-radius: 50%;
+              object-fit: cover;
+            }
+          }
+
+          .single-message-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            font-family: 'Poppins';
+            font-weight: 500;
+            font-size: 14px;
+            color: grey;
+            max-width: 70%;
+
+            p {
+              font-family: 'Roboto';
+              font-weight: 400;
+              background-color: #f6f6f6;
+              padding: 0.65rem 1rem;
+              border-radius: 0px 0.8rem 0.8rem 0.8rem;
+              max-width: max-content;
+            }
+
+            img {
+              width: 50%;
+              border-radius: 0.5rem;
+              object-fit: cover;
+            }
+          }
+
+          &.own-messages {
+            flex-direction: row-reverse;
+
+            .single-message-content {
+              align-items: flex-end;
+              p {
+                font-family: 'Roboto';
+                font-weight: 400;
+                background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+                border-radius: 0.8rem 0px 0.8rem 0.8rem;
+                color: white;
+                max-width: max-content;
+              }
+            }
+          }
+        }
+
+      }
+      
+      .disabled {
+        pointer-events: none;
+        opacity: 0.5;
+      }
+
+      .input-container {
+        height: 1.2rem;
+        background-color: #f6f6f6;
+        padding-left: 1.2rem;
+        padding-top: 1rem;
+        padding-right: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.6rem;
+        width: 91%;
+        margin-left: 1.2rem;
+        margin-right: 1.2rem;
+        margin-top: 1.2rem;
+        border-radius: 50px;
+
+        input {
+          // background-color: green;
+          border: none;
+          outline: none;
+          background-color: transparent;
+          // color: #4d7cfa;
+          background-image: linear-gradient( 184.1deg,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          font-family: 'Poppins';
+          font-size: 0.9rem;
+          font-weight: 500;
+          width: 100%;
+
+          &::placeholder {
+            color: #678ef9;
+          }
+        }
+
+        .send-buttons-wrapper {
+          display: flex;
+          align-items: center;
+          gap: 0.8rem;
+
+          label {
+            img { 
+              cursor: pointer;
+            }
+          }
+
+          .send-btn {
+            background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(255,209,67,1) 0%, rgba(255,145,83,1) 90% );
+            border-radius: 50%;
+            cursor: pointer;
+            width: 2.4rem;
+            height: 2.4rem;
+            margin-right: -0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            img {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              width: 1.3rem;
+              height: 1.3rem;
+            }
+          }
+        }
+      }
+
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// register page css  ---------------------------------------------
+// .register-form-container {
+//   height: 100vh;
+//   background-color: #a7bcff;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   flex-direction: column;
+
+
+//   .register-form-wrapper {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 10px;
+//     background-color: white;
+//     padding: 2rem 5rem;
+//     border-radius: 9px;
+
+//     .app-name {
+//       color: #5d5b8d;
+//       font-weight: bold;
+//       font-size: 24px;
+//       font-family: 'Poppins';
+//     }
+
+//     .heading {
+//       color: #5d5b8d;
+//       font: 18px;
+//       font-family: 'Roboto';
+//     }
+
+//     form {
+//       display: flex;
+//       flex-direction: column;
+//       gap: 1rem;
+
+//       input {
+//         width: 17rem;
+//         padding: 12px;
+//         border: none;
+//         border-bottom: 1px solid #a7bcff;
+//         &::placeholder {
+//           color: rgb(175, 175, 175);
+//         }
+//         input:focus {
+//           outline: none !important;
+//           border: none !important;
+//         }
+//       }
+
+//       button {
+//         height: 2.3rem;
+//         border-radius: 6px;
+//         background-color: #a7bcff;
+//         color: white;
+//         border: none;
+//         cursor: pointer;
+//       }
+
+//       label {
+//         display: flex;
+//         align-items: center;
+//         column-gap: 0.6rem;
+//         color: #8da4f1;
+//         font-size: 14px;
+//         cursor: pointer;
+
+//         img {
+//           width: 2.7rem;
+//           height: 2.7rem;
+//         }
+//       }
+//     }
+
+//     p {
+//       color: #5d5b8d !important;
+//       font-size: 15px;
+//       margin-top: 0.4rem;
+//       font-family: 'Roboto';
+//     }
+
+//   }
+// }
+
+
+
+// login page css  ---------------------------------------------
+// .login-form-container {
+//   height: 100vh;
+//   background-color: #a7bcff;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   flex-direction: column;
+
+
+//   .login-form-wrapper {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 10px;
+//     background-color: white;
+//     padding: 2rem 5rem;
+//     border-radius: 9px;
+
+//     .app-name {
+//       color: #5d5b8d;
+//       font-weight: bold;
+//       font-size: 24px;
+//       font-family: 'Poppins';
+//     }
+
+//     .heading {
+//       color: #5d5b8d;
+//       font: 18px;
+//       font-family: 'Roboto';
+//     }
+
+//     form {
+//       display: flex;
+//       flex-direction: column;
+//       gap: 1rem;
+
+//       input {
+//         width: 17rem;
+//         padding: 12px;
+//         border: none;
+//         border-bottom: 1px solid #a7bcff;
+//         &::placeholder {
+//           color: rgb(175, 175, 175);
+//         }
+//         input:focus {
+//           outline: none !important;
+//           border: none !important;
+//         }
+//       }
+
+//       button {
+//         height: 2.3rem;
+//         border-radius: 6px;
+//         background-color: #a7bcff;
+//         color: white;
+//         border: none;
+//         cursor: pointer;
+//       }
+
+//       label {
+//         display: flex;
+//         align-items: center;
+//         column-gap: 0.6rem;
+//         color: #8da4f1;
+//         font-size: 14px;
+//         cursor: pointer;
+
+//         img {
+//           width: 2.7rem;
+//           height: 2.7rem;
+//         }
+//       }
+//     }
+
+//     p {
+//       color: #5d5b8d !important;
+//       font-size: 15px;
+//       margin-top: 0.4rem;
+//       font-family: 'Roboto';
+//     }
+
+//   }
+// }
+
